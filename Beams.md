@@ -28,9 +28,9 @@ Recipe: 3 Chozite Bars
 
 Slot Type: Utility
 
-Addon Damage:
+Addon Damage: 50%
 
-Addon Heat:
+Addon Heat: 50%
 
 Addon Speed:
 
