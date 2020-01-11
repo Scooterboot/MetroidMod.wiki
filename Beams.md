@@ -18,7 +18,7 @@ Addon Speed:-30%
 
 Effect: Shots freeze enemies
 
-**Wave Beam**
+**Wave Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/WaveBeamAddon.png)
 
 Recipe: 3 Chozite Bars
 
@@ -32,204 +32,312 @@ Addon Damage: 50%
 
 Addon Heat: 50%
 
+Addon Speed: 0%
+
+Effect: Shots Penetrate terrain by a limited depth.
+
+**Spazer** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/SpazerAddon.png)
+
+Recipe: 6 Chozoite bars
+
+15 Topaz
+
+10 Jungle Spores
+
+Slot Type: Primary A
+
+Addon Damage:25%
+
+Addon Heat:50%
+
+Addon Speed:15%
+
+Effect: beam fires 3 shots at once, effectively tripling its damage.
+
+**Plasma Beam(Green)** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/PlasmaBeamGreenAddon.png)
+
+Recipe: 3 Chozite Bar
+
+15 Cursed Flame
+
+5 Emerald
+
+10 Souls of Light
+
+Slot Type: Primary B
+
+Addon Damage:100%
+
+Addon Heat:+75%
+
+Addon Speed:-15%
+
+Effect: Shots pirce enemies.
+
+**Plasma Beam(Red)** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/PlasmaBeamRedAddon.png)
+
+Recipe: 3 Chozite Bars
+
+15 Ichor
+
+5 Ruby
+
+10 Souls of Light
+
+Slot Type: Primary B
+
+Addon Damage:100%
+
+Addon Heat:+75%
+
+Addon Speed:-15%
+
+Effect: Shots set enemies ablaze with fire, or frost burns them if ice beam is installed.
+
+**Charge Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/ChargeBeamAddon.png)
+
+Recipe: 3 chozoite bars
+
+1 Mana Crystal
+
+2 Fallen Stars
+
+Slot Type: Charge
+
+Addon Damage: x3 Damage
+
+Addon Heat: x2 overheat
+
 Addon Speed:
 
-Effect:
-
-**Spazer**
-
-Recipe:
-
-Addon Damage:
-
-Addon Heat:
-
-Addon Speed:
-
-Effect:
-
-**Plasma Beam(Green)**
-
-Recipe:
-
-Addon Damage:
-
-Addon Heat:
-
-Addon Speed:
-
-Effect:
-
-**Plasma Beam(Red)**
-
-Recipe:
-
-Addon Damage:
-
-Addon Heat:
-
-Addon Speed:
-
-Effect:
-
-**Charge Beam**
-
-Recipe:
-
-Addon Damage:
-
-Addon Heat:
-
-Addon Speed:
-
-Effect:
+Effect: Adds charge effect, Charge by holding click
 
 ### Version 2 Set
 
-**Ice Beam V2**
+**Ice Beam V2** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V2/IceBeamV2Addon.png)
 
-Recipe:
+Recipe: 1 Ice Beam Addon
 
-Addon Damage:
+10 BeetleHusk
 
-Addon Heat:
+1 Frost Core
 
-Addon Speed:
+10 Souls of Night
 
-Effect:
+10 Sapphire
 
-**Wave Beam V2**
+Slot Type: Secondary
 
-Recipe:
+Addon Damage:225% 
 
-Addon Damage:
+Addon Heat:50%
 
-Addon Heat:
+Addon Speed:-30%
 
-Addon Speed:
+Effect:Shots freeze enemies,  each time the enemy is shot, they will become 20% slower, after 5 shots the enemy will become completely frozen.
 
-Effect:
+**Wave Beam V2** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V2/WaveBeamV2Addon.png)
 
-**Wide Beam**
+Recipe: 1 Wave Beam Addon
 
-Recipe:
+5 Specter bars
 
-Addon Damage:
+10 Amethyst
 
-Addon Heat:
+10 Souls of Night
 
-Addon Speed:
+Slot Type: Utility
 
-Effect:
+Addon Damage:125%
 
-**Nova Beam**
+Addon Heat:75%
 
-Recipe:
+Addon Speed:0%
 
-Addon Damage:
+Effect: Shots penetrate terrain by an extended depth.
 
-Addon Heat:
+**Wide Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V2/WideBeamAddon.png)
 
-Addon Speed:
+Recipe: 1 Spazer Addon
 
-Effect:
+15 Topaz
 
-**Charge Beam V2**
+10 Hallowed Bars
 
-Recipe:
+5 Souls of Sight
 
-Addon Damage:
+Slot type: Primary A
 
-Addon Heat:
+Addon Damage:100%
 
-Addon Speed:
+Addon Heat:75%
 
-Effect:
+Addon Speed:15%
+
+Effect: beam fires 3 shots at once, effectively tripling its damage.
+
+**Nova Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V2/NovaBeamAddon.png)
+
+Recipe: 1 Plasma Beam Green Addon or 1 Plasma Beam Red Addon
+
+10 Chlorophyte Bars
+
+5 Emerald
+
+5 Souls of Sight
+
+Slot Type: Primary B
+
+Addon Damage:225%
+
+Addon Heat:100%
+
+Addon Speed:-15%
+
+Effect: Shots pierce enemies, shots set enemies ablaze with cursed fire, or frost burns them if ice beam V2 is installed.
+
+**Charge Beam V2** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V2/ChargeBeamV2Addon.png)
+
+Recipe: 1 Charge Beam
+
+10 Souls of Might
+
+1 Illegal Gun Parts
+
+Slot Type: Charge
+
+Addon Damage: x4 damage
+
+Addon Heat: x2.5 Overheat
+
+Addon Speed: 0%
+
+Effect: Adds Charge effect, Charge by holding click.
 
 ### Version 3 Set
 
-**Stardust Beam**
+**Stardust Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V3/StardustBeamAddon.png)
 
-Recipe:
+Recipe: 18 Stardust Fragments
 
-Addon Damage:
+Slot Type: Secondary
 
-Addon Heat:
+Addon Damage:260%
 
-Addon Speed:
+Addon Heat:50%
 
-Effect:
+Addon Speed:-30%
 
-**Vortex Beam**
+Effect:Shots freeze enemies,  each time the enemy is shot, they will become 20% slower, after 5 shots the enemy will become completely frozen.
 
-Recipe:
+**Vortex Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V3/VortexBeamAddon.png)
 
-Addon Damage:
+Recipe: 18 Vortex Fragments
 
-Addon Heat:
+Slot Type: Primary A
 
-Addon Speed:
+Addon Damage:150%
 
-Effect:
+Addon Heat:100%
 
-**Nebula Beam**
+Addon Speed:25%
 
-Recipe:
+Effect:Beam fires 5 shots at once.
 
-Addon Damage:
+**Nebula Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V3/NebulaBeamAddon.png)
 
-Addon Heat:
+Recipe: 18 Nebula Fragments
 
-Addon Speed:
+Slot Type: Utility
 
-Effect:
+Addon Damage:225%
 
-**Solar Beam**
+Addon Heat:100%
 
-Recipe:
+Addon Speed:0%
 
-Addon Damage:
+Effect:Shots penetrate terrain by an extended depth, shots home in on enemies.
 
-Addon Heat:
+**Solar Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V3/SolarBeamAddon.png)
 
-Addon Speed:
+Recipe: 18 Solar Fragements
 
-Effect:
+Slot Type: Primary B
 
-**Luminite Beam**
+Addon Damage:300%
 
-Recipe:
+Addon Heat:150%
 
-Addon Damage:
+Addon Speed:-15%
 
-Addon Heat:
+Effect: Shots set enemies ablaze with the daybroken debuff.
 
-Addon Speed:
+**Luminite Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/V3/LuminiteBeamAddon.png)
 
-Effect:
+Recipe: 5 Luminite Bars
+
+2 Nebula Fragments
+
+2 Solar Fragments
+
+2 Vortex Fragments
+
+2 Stardust Fragments
+
+Slot Type: Charge
+
+Addon Damage:x5
+
+Addon Heat:x3 Overheat
+
+Addon Speed:0%
+
+Effect: Adds Charge effect, Charge by holding click.
 
 ### Misc. Beam Set
 
-**Phazon Beam**
+**Phazon Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/PhazonBeamAddon.png) 
 
-Recipe:
+Recipe: 6 Shroomite Bars
 
-Addon Damage:
+12 Pure Phazon
 
-Addon Heat:
+5 Souls of Night
 
-Addon Speed:
+10 Souls of Sight
 
-Effect:
+10 Souls of Might
 
-**Hyper Beam**
+10 Souls of Fright
 
-Recipe:
+Slot Type: Charge
 
-Addon Damage:
+Addon Damage: 0%
 
-Addon Heat:
+Addon Heat: 0%
 
-Addon Speed:
+Addon Speed: 0%
+ 
+Effect: Shots have a 25% chance of inflicting a Phazon DoT debuff on enemies, only activates when secondary, utility, and primary A & B are i use, Cannot be used with out the phazon suit.
 
-Effect:
+**Hyper Beam** ![](https://github.com/Terratroid/Terraria-Metroidmod_TmodLoader/blob/master/Items/addons/HyperBeamAddon.png)
+
+Recipe: 3 Hallowed Bar
+
+20 Souls of Might
+
+20 Souls of Sight
+
+20 Soulds of Fright
+
+1 Rainbow Gun
+
+Slot Type: Charge
+
+Addon Damage: 0%
+
+Addon Heat: 0%
+
+Addon Speed: 0%
+
+Effect: Shots ignore 50% of enemy defense, only activates when the secondary, utility, and Primary A & B are in use.
